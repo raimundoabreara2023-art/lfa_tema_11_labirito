@@ -1,0 +1,10 @@
+# Palavras obrigatórias do Tema 11 (enunciado do professor).
+# Formato: palavra;aceita ou palavra;rejeita   (ε = palavra vazia)
+LSSLLS;aceita
+SLSLSL;aceita
+LSSLLSNS;aceita
+LL;rejeita
+LSSLLSN;rejeita
+O;rejeita
+ε;rejeita
+SSLL;rejeita

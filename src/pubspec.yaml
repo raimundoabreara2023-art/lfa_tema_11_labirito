@@ -1,0 +1,6 @@
+name: labirinto
+description: AFD do Tema 11 (Robô no Labirinto) - Linguagens Formais e Autômatos.
+publish_to: none
+
+environment:
+  sdk: ^3.0.0

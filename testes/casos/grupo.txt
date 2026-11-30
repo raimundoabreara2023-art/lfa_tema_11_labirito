@@ -1,0 +1,40 @@
+# Palavras do grupo: bordas da linguagem.
+# Formato: palavra;aceita ou palavra;rejeita   (ε = palavra vazia)
+
+# --- Aceitas ---
+# menores palavras aceitas (6 símbolos); completam os 4 caminhos mínimos
+LSSLSL;aceita
+SLSLLS;aceita
+# sai de F e volta
+LSSLLSOL;aceita
+# volta ao início antes de seguir
+LOLSSLLS;aceita
+SNSLSLSL;aceita
+# desvio e retorno no meio do caminho
+LSNSSLLS;aceita
+LSSLOLLS;aceita
+SLSLSLONLS;aceita
+# passa pela célula (0, 3)
+LSSLLNNSSS;aceita
+# ciclo passando por quatro células
+SLNOSLSLLS;aceita
+
+# --- Rejeitadas ---
+# um símbolo a menos
+LSSLL;rejeita
+SLSLS;rejeita
+# um símbolo a mais: sai da grade a partir de F
+LSSLLSS;rejeita
+LSSLLSL;rejeita
+# sai da grade
+N;rejeita
+LSSLLNNN;rejeita
+# bate em parede
+LSL;rejeita
+SLSLSO;rejeita
+# depois do poço não há retorno
+NLSSLLS;rejeita
+# símbolos fora do alfabeto
+lsslls;rejeita
+LSSLLSX;rejeita
+LSS LLS;rejeita
